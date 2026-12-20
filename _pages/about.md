@@ -61,6 +61,7 @@ redirect_from:
       </div>
     </div>
     <ul class="academic-news">
+      <li><time datetime="2026-12">Dec 2026</time><span>Two papers were accepted at <strong>ICLR 2027</strong>.</span></li>
       <li><time datetime="2026-09">Sept 2026</time><span>Three papers were accepted at <strong>NeurIPS 2026</strong>.</span></li>
       <li><time datetime="2026-05">Jul 2026</time><span>Progress Advantage won the <a href="https://sites.google.com/view/rlxf-icml2026/accepted-papers"><strong style="color: #d32f2f;">best paper award</strong> at workshop RLxF@ICML 2026</a></span></li>
       <li><time datetime="2026-05">May 2026</time><span>I started my summer internship as a <strong>Research Intern in Microsoft</strong>, Redmond, WA.</span></li>
