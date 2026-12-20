@@ -1,3 +1,37 @@
+- title: "Agentic World Modeling for Agent Test-time Scaling without Environment Replica"
+  authors: "<strong>Wendi Li</strong>, Huseyin A Inan, Wei-Ning Chen, Yanzhi Chen, Chetan Bansal, Saravan Rajmohan, Sharon Li"
+  venue: "ICLR"
+  year: "2027"
+  image: "/images/publications/awm.jpg"
+  pdf: "https://arxiv.org/pdf/2610.40927"
+  code: "https://github.com/WindyLee0822/Agentic_World_Model"
+  categories:
+    - agents
+    - selected
+
+- title: "Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning"
+  authors: "Yiteng Mao, <strong>Wendi Li</strong>, Sharon Li"
+  venue: "ICLR"
+  year: "2027"
+  image: "/images/publications/sdft.jpg"
+  pdf: "https://arxiv.org/pdf/2612.08430"
+  code: "https://github.com/RicharMd/TRSD"
+  categories:
+
+
+- title: "Entropy Dynamics in Agent Reinforcement Learning"
+  authors: "<strong>Wendi Li</strong>, Shawn Im, Sharon Li"
+  venue: "NeurIPS"
+  year: "2026"
+  image: "/images/publications/cyclical-entropy.jpg"
+  pdf: "https://arxiv.org/pdf/2605.27954"
+  code: "https://github.com/WindyLee0822/SEAL"
+  categories:
+    - rl
+    - agents
+    - selected
+
+
 - title: "Entropy Dynamics in Agent Reinforcement Learning"
   authors: "<strong>Wendi Li</strong>, Shawn Im, Sharon Li"
   venue: "NeurIPS"
